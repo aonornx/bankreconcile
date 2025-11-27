@@ -1,10 +1,10 @@
-import React, { useState, useEffect } from 'react';
-import { Database, ShieldCheck, AlertTriangle, RefreshCw, ArrowRight, FileSpreadsheet, CheckCircle2, Building2, FileText, Loader2, X, AlertCircle } from 'lucide-react';
+import { useState, useEffect } from 'react';
+import { Database, ShieldCheck, AlertTriangle, RefreshCw, FileSpreadsheet, CheckCircle2, Building2, FileText, Loader2, X } from 'lucide-react';
 import * as XLSX from 'xlsx';
 
 import { FileUpload } from './components/FileUpload';
 import { analyzeStatement, analyzeSapExport } from './services/geminiService';
-import { FileState, SapFileState, ProcessingStatus, ComparisonResult, ExtractedData, ExtractedSapData } from './types';
+import { FileState, SapFileState, ProcessingStatus, ComparisonResult } from './types';
 import { formatCurrency } from './utils/formatters';
 
 // --- Helpers ---
