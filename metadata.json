@@ -1,0 +1,5 @@
+{
+  "name": "AutoReconcile AI",
+  "description": "ระบบตรวจสอบยอดคงเหลือ Statement อัจฉริยะ เปรียบเทียบข้อมูล PDF และ SAP Excel อัตโนมัติด้วย AI",
+  "requestFramePermissions": []
+}
